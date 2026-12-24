@@ -1,4 +1,6 @@
-# <img src="Media/Unary.png" width="48" align="center" alt="Unary cover art with a pink ring and a musical note on white"> Unary
+# Unary
+
+<img src="Media/Unary.png" width="128" align="center" alt="Unary cover art with a pink ring and a musical note on white">
 
 **Unary** by urntt. Track 01 of **Arity**.
 
