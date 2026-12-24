@@ -1,0 +1,15 @@
+# REAPER caches and backup projects
+*.reapeaks
+*.reapindex
+*.rpp-bak
+*.rpp-bak.*
+*.rpp-UNDO
+*.rpp-NEWTEMP
+
+# Local renders of Unary.rpp
+/Unary-Render.*
+
+# Desktop metadata
+.DS_Store
+Thumbs.db
+desktop.ini

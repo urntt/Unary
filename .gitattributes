@@ -1,0 +1,16 @@
+*.wav binary
+*.flac binary
+*.mp3 binary
+*.mid binary
+*.png binary
+
+# Preserve the original REAPER files on all platforms.
+*.rpp -text whitespace=cr-at-eol
+*.jsfx -text whitespace=cr-at-eol
+*.md text eol=lf
+LICENSE text eol=lf
+LICENSES/*.txt text eol=lf
+SHA256SUMS.txt text eol=lf
+
+# Only this bank exceeds GitHub's 100 MiB per-file limit.
+/Effects/Unary/Keyboard.wav filter=lfs diff=lfs merge=lfs -text
